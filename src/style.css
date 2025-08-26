@@ -1,0 +1,286 @@
+header {
+    width: 98%;
+    margin: 5px;
+    padding: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #4692be;
+    position: fixed;
+}
+
+header img {
+    width: 90px;
+    height: 90px;
+    border-radius: 30%;
+    color: rgb(86, 86, 234);
+}
+
+header nav ul {
+    list-style: none;
+    display: flex;
+    align-items: center;
+
+}
+
+header nav ul li {
+    padding: 5px;
+}
+
+header nav ul li a {
+    color: white;
+    text-decoration: none;
+    padding: 5px;
+    font-size: 20px;
+}
+
+.image img {
+    width: 100%;
+    height: 100vh;
+    object-fit: cover;
+}
+
+header nav ul li:first-child {
+    display: flex;
+    align-items: center;
+    background-color: white;
+    color: #358bbd !important;
+    padding: 5px;
+    border-radius: 10px;
+}
+
+header nav ul li:first-child a,
+header nav ul li:first-child svg {
+    background-color: white;
+    color: #358bbd !important;
+    padding: 5px;
+    margin: 0;
+
+}
+
+.list {
+    display: flex;
+    align-items: center;
+}
+
+header nav ul li:not(:first-child):hover a {
+    color: rgb(168, 150, 150);
+    color: #dcdcdc;
+    padding-left: 5px;
+}
+
+@media(max-width:768px) {
+    header nav ul {
+        display: none;
+    }
+
+    header img {
+        margin-left: 10px;
+    }
+}
+
+header .fa {
+    color: white;
+    margin-right: 15px;
+    font-size: 45px;
+}
+
+aside {
+    width: 300px;
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    left: 0;
+    transform: translateX(-100%);
+    background: #358bbd;
+    z-index: 11;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    border-radius: 30px;
+    transition: transform 0.6s ease-in-out;
+}
+
+aside h1 {
+    color: #cccaca;
+    margin-left: 30px;
+    font-size: 30px;
+    letter-spacing: 3px;
+}
+
+aside.open {
+    transform: translate(0);
+}
+
+aside ul li {
+    font-size: 20px;
+    list-style: none;
+    text-align: center;
+    letter-spacing: 3px;
+    padding: 5px;
+    margin: 5px;
+    cursor: pointer;
+}
+
+aside nav ul li a {
+    text-decoration: none;
+    color: white;
+    transition: letter-spacing 0.4s ease, color 0.3s ease;
+}
+
+aside nav ul li a:hover {
+    letter-spacing: 0px;
+    color: #b4b3b3;
+}
+
+.wrapper {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    background-image: url(images/istockphoto-2205132588-2048x2048.jpg);
+}
+
+.wrapper img{
+    width: 100%;
+    height: 100vh;
+}
+
+.app {
+    --accent: #27ae60;
+    --accent-weak: rgba(39, 174, 96, .25);
+    width: 340px;
+    text-align: center;
+}
+
+.ring {
+    position: relative;
+    width: 320px;
+    height: 320px;
+    margin-bottom: 20px;
+}
+
+
+.bead {
+    position: absolute;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background-color: var(--accent-weak);
+    transition: background .25s, box-shadow 0.25s, transform .25s;
+}
+
+.bead.active {
+    background: var(--accent);
+    box-shadow: 0 0 10px var(--accent);
+}
+
+.center {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 200px;
+    height: 200px;
+    background-color: #e3e3e3;
+    transform: translate(-50%, -50%);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, .08);
+    padding: 12px;
+}
+
+.center h3 {
+    margin: 0;
+    color: var(--accent);
+    font-size: 22px;
+    line-height: 1.5;
+    font-weight: 700;
+}
+
+.controls {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.btn {
+    padding: 10px 18px;
+    border: none;
+    border-radius: 12px;
+    background: var(--accent);
+    color: #fff;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+#reset {
+    background: #9aa6b2;
+}
+
+#start:hover {
+    background-color: #197ab3;
+}
+
+#reset:hover {
+    background: #8f9aa5;
+}
+
+.muted {
+    color: white;
+    margin-top: 10px;
+    font-size: 26px;
+}
+
+footer {
+    height: 50vh;
+    background: url(images/Al\ Aqsa\ Mosque\ Jerusalem\ Israel\ Desktop\ Background\ HD\ 1080p.jpg);
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    text-align: space-evenly;
+}
+
+
+footer div {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+
+footer div h2 {
+    margin-bottom: 12px;
+    font-size: 22px;
+    color: white;
+}
+
+
+footer div ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+}
+
+
+footer div ul li {
+    font-size: 18px;
+    color: white;
+    transition: all 0.3s ease;
+    padding: 10px;
+}
+
+
+footer div ul li:hover {
+    margin-left: 15px;
+    cursor: pointer;
+    text-decoration: underline;
+}
